@@ -21,6 +21,11 @@ MonoBehaviour:
     m_SerializedLabels:
     - model
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a8eb9fb0fb4aa214ebc15da9058571ca
+    m_Address: Assets/Prefabs/GameObject.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   m_ReadOnly: 0
   m_Settings: {fileID: 11400000, guid: 9a359772f4f7555469ee1226ff113efe, type: 2}
   m_SchemaSet:
